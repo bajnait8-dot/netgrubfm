@@ -10,17 +10,19 @@
 *clear_menu: normal
 *cmp: cmp
 *cpuid: cpuid
+*cputemp: cpuid
 *crc: hashsum
 *cryptomount: cryptodisk
 *date: date
 *dd: dd
-*drivemap: drivemap
+*drivemap: map
 *echo: echo
 *expr: expr
 *extract_syslinux_entries_configfile: syslinuxcfg
 *extract_syslinux_entries_source: syslinuxcfg
 *file: file
 *functional_test: functional_test
+*geometry: geometry
 *getkey: getkey
 *gettext: gettext
 *gptprio.next: gptprio
@@ -51,7 +53,7 @@
 *loadfile: memrw
 *loopback: loopback
 *ls: ls
-*lsacpi: lsacpi
+*lsacpi: acpi
 *lspci: lspci
 *lua: lua
 *map: map
@@ -71,6 +73,7 @@
 *read_dword: memrw
 *read_word: memrw
 *regexp: regexp
+*reset: reboot
 *save_env: loadenv
 *search: search
 *sendkey: sendkey
@@ -101,6 +104,7 @@
 *verify_detached: pgp
 *vhd: loopback
 *videomode: videoinfo
+*vt_acpi: map
 *wimboot: wimboot
 *wimtools: wimboot
 *zfskey: zfscrypt
@@ -134,6 +138,9 @@ cutmem: mmap
 decrement: increment
 distrust: pgp
 dump: minicmd
+efiemu_loadcore: efiemu
+efiemu_prepare: efiemu
+efiemu_unload: efiemu
 eval: eval
 exit: minicmd
 export: normal
@@ -143,7 +150,7 @@ extract_legacy_entries_configfile: legacycfg
 extract_legacy_entries_source: legacycfg
 false: true
 freedos: freedos
-gamepad_dpad: usb_gamepad
+fwsetup: reboot
 gdbstub: gdb
 gdbstub_break: gdb
 gdbstub_stop: gdb
@@ -221,7 +228,6 @@ read: read
 read_file: read
 reboot: reboot
 rename: fatfs
-reset: reboot
 return: normal
 rm: fatfs
 rmmod: minicmd
@@ -242,6 +248,7 @@ time: time
 touch: fatfs
 true: true
 truecrypt: truecrypt
+type: alias
 umount: fatfs
 unalias: alias
 usb: usbtest

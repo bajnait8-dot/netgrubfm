@@ -1,7 +1,7 @@
 videotest: font video gfxmenu
+setkey: extcmd
 odc: archelp
 loopback: extcmd
-setkey: extcmd
 macho:
 ini: lua extcmd
 gcry_des: crypto
@@ -31,7 +31,7 @@ gfxmenu: video_colors trig bitmap_scale gfxterm font normal video bitmap
 jfs:
 help: extcmd normal
 configfile: normal
-map: uuid dp extcmd normal boot
+map: uuid dp extcmd normal boot mmap
 gfxterm_menu: font functional_test procfs normal video_fb
 gcry_idea: crypto
 tr: extcmd
@@ -78,19 +78,18 @@ offsetio:
 file: macho elf extcmd offsetio
 video_colors:
 hashsum: crypto extcmd normal
-halt:
+halt: extcmd
 stat: extcmd normal mmap
 gfxterm_background: video_colors bitmap_scale gfxterm extcmd video bitmap
 search_fs_uuid:
 gcry_dsa: pgp mpi
 keystatus: extcmd
-linux: verifiers boot fdt
+linux: boot fdt
 geli: cryptodisk crypto gcry_sha512 pbkdf2 gcry_sha256
 cmdline_cat_test: font functional_test procfs normal video_fb
 part_sun:
 pbkdf2_test: functional_test pbkdf2 gcry_sha1
 sbpolicy: extcmd
-verifiers:
 bufio:
 lua: setjmp extcmd datetime normal mmap
 blscfg: extcmd normal
@@ -110,7 +109,7 @@ xnu_uuid: gcry_md5
 mul_test: functional_test
 adler32: crypto
 terminal:
-shim_lock: verifiers
+shim_lock:
 div:
 crypto:
 part_bsd: part_msdos
@@ -140,7 +139,7 @@ strtoull_test: functional_test
 bitmap:
 ntfs: fshelp
 wimboot: lua map extcmd normal procfs xzio
-tpm: verifiers
+tpm:
 gcry_crc: crypto
 efiload: extcmd
 png: bufio bitmap
@@ -166,13 +165,13 @@ search_part_uuid: gpt
 raid6rec: diskfilter
 lsefisystab:
 minix2:
-lsacpi: extcmd acpi
+fixed_vdi:
 datehook: datetime
 loadenv: disk extcmd
 bitmap_scale: bitmap
 probe: extcmd
 minix3:
-dp: net lua extcmd efinet
+dp: net lua extcmd efinet procfs
 tar: archelp
 hfs: fshelp
 procfs: archelp
@@ -182,7 +181,7 @@ kernel:
 vhd:
 acpi: extcmd procfs video mmap
 tga: bufio bitmap
-reboot: extcmd
+reboot: halt extcmd
 serial: extcmd terminfo
 zfscrypt: crypto pbkdf2 zfs extcmd gcry_sha1 gcry_rijndael
 dm_nv: diskfilter
@@ -235,9 +234,8 @@ qnx6: fshelp
 scsi:
 partnew: disk extcmd
 cat: extcmd
-pgp: crypto verifiers extcmd mpi gcry_sha1
-normal: net terminal crypto verifiers bufio datetime extcmd boot gettext
-lzmaio:
+pgp: crypto extcmd mpi gcry_sha1
+normal: net terminal crypto bufio datetime extcmd boot gettext
 ufs1:
 mdraid09: diskfilter
 lvm: diskfilter

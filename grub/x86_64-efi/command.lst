@@ -11,6 +11,7 @@
 *clear_menu: normal
 *cmp: cmp
 *cpuid: cpuid
+*cputemp: cpuid
 *crc: hashsum
 *cryptomount: cryptodisk
 *date: date
@@ -38,6 +39,7 @@
 *grubfm_hex: grubfm
 *grubfm_open: grubfm
 *grubfm_set: grubfm
+*halt: halt
 *hashsum: hashsum
 *hdparm: hdparm
 *help: help
@@ -58,7 +60,7 @@
 *loadfile: memrw
 *loopback: loopback
 *ls: ls
-*lsacpi: lsacpi
+*lsacpi: acpi
 *lspci: lspci
 *lua: lua
 *map: map
@@ -151,10 +153,8 @@ false: true
 fix_video: fixvideo
 fixmmap: fixmmap
 fwsetup: reboot
-gamepad_dpad: usb_gamepad
 gptrepair: gptrepair
 gptsync: gptsync
-halt: halt
 help: minicmd
 hexdump_random: random
 increment: increment
@@ -261,6 +261,7 @@ testload: testload
 time: time
 touch: fatfs
 true: true
+type: alias
 umount: fatfs
 unalias: alias
 usb: usbtest

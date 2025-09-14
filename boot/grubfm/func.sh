@@ -35,7 +35,7 @@ function auto_swap {
     regexp -s devnum '^hd([0-9]+).*$' ${grubfm_disk};
     if test "devnum" != "0";
     then
-      drivemap -s (hd0) (${grubfm_disk});
+       -s (hd0) (${grubfm_disk});
     fi;
   fi;
 }
@@ -45,7 +45,7 @@ function swap_hd01 {
   then
     if [ "${bootdev}" = "hd0" ];
     then
-      drivemap -s (hd0) (hd1);
+       -s (hd0) (hd1);
     fi;
   fi;
 }

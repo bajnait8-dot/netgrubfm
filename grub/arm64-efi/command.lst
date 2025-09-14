@@ -37,6 +37,7 @@
 *grubfm_hex: grubfm
 *grubfm_open: grubfm
 *grubfm_set: grubfm
+*halt: halt
 *hashsum: hashsum
 *help: help
 *hexdump: hexdump
@@ -50,7 +51,7 @@
 *loadfile: memrw
 *loopback: loopback
 *ls: ls
-*lsacpi: lsacpi
+*lsacpi: acpi
 *lua: lua
 *map: map
 *md5sum: hashsum
@@ -131,7 +132,6 @@ fixmmap: fixmmap
 fwsetup: reboot
 gptrepair: gptrepair
 gptsync: gptsync
-halt: halt
 help: minicmd
 increment: increment
 initrd: linux
@@ -204,6 +204,7 @@ testload: testload
 time: time
 touch: fatfs
 true: true
+type: alias
 umount: fatfs
 unalias: alias
 version: version

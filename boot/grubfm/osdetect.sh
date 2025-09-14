@@ -20,7 +20,7 @@ function auto_swap {
     regexp -s devnum '^hd([0-9]+).*$' $root;
     if test "devnum" != "0";
     then
-      drivemap -s (hd0) ($root);
+       -s (hd0) ($root);
     fi;
   fi;
 }

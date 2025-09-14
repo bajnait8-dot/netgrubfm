@@ -7,7 +7,7 @@ function auto_swap {
     regexp -s devnum '^hd([0-9]+).*$' ${grubfm_disk};
     if test "devnum" != "0";
     then
-      drivemap -s (hd0) (${grubfm_disk});
+       -s (hd0) (${grubfm_disk});
     fi;
   fi;
 }
@@ -36,7 +36,7 @@ wimboot --rawwim --testmode=no \
         @:boot.wim:"${grubfm_file}";
 
     boot;
-	
+
 elif [ "$grub_platform" = "pc" ];
 then
   set enable_progress_indicator=1;

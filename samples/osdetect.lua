@@ -73,7 +73,7 @@ function enum_device (device, fs, uuid)
 
   local drive_num = string.match (device, "hd(%d+)")
   if (drive_num ~= nil) and (drive_num ~= "0") then
-    source = source .. "\ndrivemap -s hd0 hd" .. drive_num
+    source = source .. "\n -s hd0 hd" .. drive_num
   end
 
   title = nil
